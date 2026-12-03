@@ -15,7 +15,7 @@ javafx {
     modules = [ "javafx.controls", "javafx.web" ]
 }
 
-// 🔥 WPILib setup
+// WPILib setup
 wpilibTools.deps.wpilibVersion = wpi.versions.wpilibVersion.get()
 
 def nativeConfigName = 'wpilibNatives'

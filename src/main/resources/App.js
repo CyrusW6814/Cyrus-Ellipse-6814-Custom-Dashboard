@@ -57,9 +57,8 @@ document.addEventListener("mouseup", () => dragging = false);
 // =========================
 function updateRobot(x, y) {
   const robot = document.getElementById("robot");
-
   robot.style.left = (x * 100) + "%";
-  robot.style.top = (y * 100) + "%";
+  robot.style.top = ((1 - y) * 100) + "%";
 }
 
 // =========================
