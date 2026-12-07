@@ -32,6 +32,8 @@ waitForConstants();
 // =========================
 // TARGET DRAGGING (2026)
 // =========================
+
+// This whole part is basically useless, as in doesn't make bot aim where the target is
 const target = document.getElementById("target");
 
 let dragging = false;
@@ -55,6 +57,7 @@ document.addEventListener("mouseup", () => dragging = false);
 // =========================
 // ROBOT UPDATE (FROM JAVA)
 // =========================
+
 function updateRobot(x, y) {
   const robot = document.getElementById("robot");
 
@@ -68,6 +71,7 @@ function updateRobot(x, y) {
 // =========================
 // CONNECTION STATUS
 // =========================
+
 function updateConnection(connected) {
   const status = document.getElementById("status");
 
@@ -77,6 +81,7 @@ function updateConnection(connected) {
 // =========================
 // UPDATE TIMERS (2026)
 // =========================
+
 function clamp(val, min, max) {
   return Math.max(min, Math.min(max, val));
 }
@@ -120,6 +125,7 @@ function updateTimers(matchTime, isAuto) {
     nextPhase.innerText = phases[currentPhase].innerText;
   }
 }
+
 // =========================
 // PHASE COLOR (FRC Rebuilt 2026)
 // =========================
@@ -140,6 +146,7 @@ function updatePhases(isRed) {
 // =========================
 // BUTTONS
 // =========================
+
 function connectRobot() {
   window.java.connectRobot();
   document.getElementById("status").innerText = "Connecting to robot...";
@@ -148,4 +155,40 @@ function connectRobot() {
 function connectSim() {
   window.java.connectSim();
   document.getElementById("status").innerText = "Connecting to simulation...";
+}
+
+// =========================
+// INDICATORS
+// =========================
+// Temp note: these are placeholders for now 3 hours of sleep is fun
+// Indicators for status
+function AutoAlignIndicator(){
+
+}
+
+function updateElevatorIndicator(){
+  
+}
+
+function updateIntakeIndicator(){
+
+}
+
+function updateOutakeIndicator(){
+  
+}
+
+// Indicators for game
+function newPhaseIndicator(){
+
+}
+
+// Temp note: unsure if this would make the drivers more stressed
+function updateScoreIndicator(){
+
+}
+
+// Temp note: hope this could be useful in on the fly decision making
+function updateDistanceFromSource(){
+
 }
