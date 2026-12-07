@@ -162,7 +162,7 @@ function connectSim() {
 // =========================
 // Temp note: these are placeholders for now 3 hours of sleep is fun
 // Indicators for status
-function AutoAlignIndicator(){
+function autoAlignIndicator(){
 
 }
 
@@ -174,12 +174,12 @@ function updateIntakeIndicator(){
 
 }
 
-function updateOutakeIndicator(){
+function updateOuttakeIndicator(){
   
 }
 
 // Indicators for game
-function newPhaseIndicator(){
+function nextPhaseIndicator(){
 
 }
 
